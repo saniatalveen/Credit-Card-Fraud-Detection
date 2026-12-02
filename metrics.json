@@ -1,0 +1,39 @@
+{
+  "best_model": "Random Forest",
+  "total_rows": 284807,
+  "frauds": 492,
+  "train_rows": 227845,
+  "test_rows": 56962,
+  "results": {
+    "Logistic Regression": {
+      "precision": 0.06097560975609756,
+      "recall": 0.9183673469387755,
+      "f1": 0.11435832274459974,
+      "confusion_matrix": [
+        [
+          55478,
+          1386
+        ],
+        [
+          8,
+          90
+        ]
+      ]
+    },
+    "Random Forest": {
+      "precision": 0.8181818181818182,
+      "recall": 0.826530612244898,
+      "f1": 0.8223350253807107,
+      "confusion_matrix": [
+        [
+          56846,
+          18
+        ],
+        [
+          17,
+          81
+        ]
+      ]
+    }
+  }
+}
